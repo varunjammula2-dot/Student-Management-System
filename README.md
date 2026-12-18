@@ -4,7 +4,7 @@ A web-based Student Management System developed using Python, Streamlit, and TiD
 
 Live Demo
 
-"Open Student Management System" (PASTE_YOUR_STREAMLIT_DEPLOYMENT_URL_HERE)
+"Open Student Management System" (https://college-student-management.streamlit.app)
 
 GitHub Repository
 
