@@ -6,6 +6,11 @@ Live Demo
 
 "Open Student Management System" (PASTE_YOUR_STREAMLIT_DEPLOYMENT_URL_HERE)
 
+GitHub Repository
+
+https://github.com/varunjammula2-dot/Student-Management-System
+
+
 Features
 
 - Student Management – Add, view, update, and delete student records.
